@@ -1,0 +1,6 @@
+[data] Real MIMIC-IV Demo, 24h-index-window features: 234 admissions, 99 unique patients, 21.8% oncology-positive.
+tamper {'valid_before_tamper': True, 'valid_after_score_tamper': False, 'valid_after_decision_tamper': False, 'tamper_detected': True}
+replay {'first_submission_flagged': False, 'resubmission_at_round_5_flagged': True, 'replay_detection_works': True}
+conflict {'first_submission_flagged': False, 'second_submission_flagged': True, 'conflict_detection_works': True}
+overhead {'model_parameters': 929, 'clients_per_round': 6, 'rounds': 20, 'repeats': 200, 'median_hash_time_us_per_round': 13.874999999607951, 'median_append_time_us_per_round': 16.833000000104903, 'median_verify_time_ms_full_chain': 0.2831460000001229, 'chain_valid': True, 'storage_bytes_total': 38387, 'storage_bytes_per_round': 1919.35}
+[saved] results/audit_security.json

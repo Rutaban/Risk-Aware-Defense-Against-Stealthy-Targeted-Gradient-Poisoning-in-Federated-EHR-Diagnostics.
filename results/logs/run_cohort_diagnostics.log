@@ -1,0 +1,12 @@
+[data] Real MIMIC-IV Demo, 24h-index-window features: 234 admissions, 99 unique patients, 21.8% oncology-positive.
+logistic_regression 0.538 +- 0.127
+random_forest 0.569 +- 0.105
+mlp_same_architecture 0.512 +- 0.104
+fedavg_no_attack 0.480 +- 0.131
+logistic_regression_grouped_5fold_cv 0.642558662809386
+univariate_auroc {'White_Blood_Cells': 0.5825029465338047, 'Hemoglobin': 0.5987892424729455, 'Platelet_Count': 0.5313939783563698, 'Lactate_Dehydrogenase_(LD)': 0.5233044037287047, 'Alkaline_Phosphatase': 0.511786135219115, 'Calcium_Total': 0.5227686703096539, 'Albumin': 0.5280724311582556, 'Creatinine': 0.5557162755812708, 'Bilirubin_Total': 0.6606664523732991, 'anchor_age': 0.5863066538090647, 'gender_M': 0.5666988106718097}
+honest {'positive_rate': 0.27065374566984807, 'sensitivity': 0.2431453676325967, 'specificity': 0.7293797522878378, 'n_client_models': 80}
+suppress {'positive_rate': 0.0, 'sensitivity': 0.0, 'specificity': 1.0, 'n_client_models': 40}
+invert {'positive_rate': 0.7296653006384758, 'sensitivity': 0.7219393207125405, 'specificity': 0.25472226627838024, 'n_client_models': 40}
+mean_split_sizes {'server_val_admissions': np.float64(47.6), 'server_val_positive': np.float64(11.6), 'test_admissions': np.float64(51.1), 'test_positive': np.float64(13.35)}
+[saved] results/cohort_diagnostics.json

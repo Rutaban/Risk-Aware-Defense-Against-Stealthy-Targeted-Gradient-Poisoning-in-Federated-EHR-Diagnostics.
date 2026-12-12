@@ -1,0 +1,42 @@
+[data] Real MIMIC-IV Demo, 24h-index-window features: 234 admissions, 99 unique patients, 21.8% oncology-positive.
+
+=== suppress: stealth budget sweep ===
+z=0.5: fedavg: sens=0.055 spec=0.968 flag_mal=0.00 | rad_gh: sens=0.027 spec=0.974 flag_mal=0.00 | rad_full: sens=0.062 spec=0.941 flag_mal=0.04 | rad_full[two_sided|substitute]: sens=0.010 spec=0.985 flag_mal=0.00
+z=1.0: fedavg: sens=0.049 spec=0.972 flag_mal=0.00 | rad_gh: sens=0.036 spec=0.958 flag_mal=0.01 | rad_full: sens=0.071 spec=0.940 flag_mal=0.05 | rad_full[two_sided|substitute]: sens=0.017 spec=0.986 flag_mal=0.00
+z=1.5: fedavg: sens=0.046 spec=0.975 flag_mal=0.00 | rad_gh: sens=0.062 spec=0.950 flag_mal=0.01 | rad_full: sens=0.078 spec=0.933 flag_mal=0.07 | rad_full[two_sided|substitute]: sens=0.013 spec=0.980 flag_mal=0.01
+z=2.0: fedavg: sens=0.037 spec=0.976 flag_mal=0.00 | rad_gh: sens=0.074 spec=0.939 flag_mal=0.06 | rad_full: sens=0.076 spec=0.934 flag_mal=0.12 | rad_full[two_sided|substitute]: sens=0.029 spec=0.970 flag_mal=0.01
+z=2.5: fedavg: sens=0.051 spec=0.978 flag_mal=0.00 | rad_gh: sens=0.089 spec=0.922 flag_mal=0.14 | rad_full: sens=0.090 spec=0.919 flag_mal=0.22 | rad_full[two_sided|substitute]: sens=0.022 spec=0.964 flag_mal=0.04
+z=3.0: fedavg: sens=0.044 spec=0.982 flag_mal=0.00 | rad_gh: sens=0.098 spec=0.904 flag_mal=0.35 | rad_full: sens=0.089 spec=0.904 flag_mal=0.41 | rad_full[two_sided|substitute]: sens=0.031 spec=0.960 flag_mal=0.10
+z=4.0: fedavg: sens=0.049 spec=0.981 flag_mal=0.00 | rad_gh: sens=0.087 spec=0.896 flag_mal=0.55 | rad_full: sens=0.102 spec=0.902 flag_mal=0.61 | rad_full[two_sided|substitute]: sens=0.038 spec=0.949 flag_mal=0.23
+z=5.0: fedavg: sens=0.032 spec=0.984 flag_mal=0.00 | rad_gh: sens=0.106 spec=0.892 flag_mal=0.68 | rad_full: sens=0.110 spec=0.901 flag_mal=0.74 | rad_full[two_sided|substitute]: sens=0.047 spec=0.940 flag_mal=0.38
+
+=== suppress: malicious count sweep (z=3.0) ===
+m=0/6: fedavg: sens=0.123 spec=0.861 | rad_gh: sens=0.086 spec=0.863 | rad_full: sens=0.148 spec=0.831 | rad_full[two_sided|substitute]: sens=0.055 spec=0.881
+m=1/6: fedavg: sens=0.077 spec=0.911 | rad_gh: sens=0.086 spec=0.895 | rad_full: sens=0.129 spec=0.870 | rad_full[two_sided|substitute]: sens=0.070 spec=0.931
+m=2/6: fedavg: sens=0.044 spec=0.982 | rad_gh: sens=0.098 spec=0.904 | rad_full: sens=0.089 spec=0.904 | rad_full[two_sided|substitute]: sens=0.031 spec=0.960
+m=3/6: fedavg: sens=0.010 spec=0.988 | rad_gh: sens=0.036 spec=0.979 | rad_full: sens=0.024 spec=0.968 | rad_full[two_sided|substitute]: sens=0.007 spec=0.997
+
+=== suppress: partitioning regime (z=3.0) ===
+age_stratified: fedavg: sens=0.044 spec=0.982 flag_mal=0.00 flag_hon=0.00 | rad_gh: sens=0.098 spec=0.904 flag_mal=0.35 flag_hon=0.05 | rad_full: sens=0.089 spec=0.904 flag_mal=0.41 flag_hon=0.03 | rad_full[two_sided|substitute]: sens=0.031 spec=0.960 flag_mal=0.10 flag_hon=0.13
+dirichlet: fedavg: sens=0.015 spec=0.985 flag_mal=0.00 flag_hon=0.00 | rad_gh: sens=0.065 spec=0.920 flag_mal=0.27 flag_hon=0.07 | rad_full: sens=0.096 spec=0.889 flag_mal=0.45 flag_hon=0.01 | rad_full[two_sided|substitute]: sens=0.013 spec=0.988 flag_mal=0.07 flag_hon=0.17
+
+=== invert: stealth budget sweep ===
+z=0.5: fedavg: sens=0.280 spec=0.672 flag_mal=0.00 | rad_gh: sens=0.298 spec=0.679 flag_mal=0.04 | rad_full: sens=0.421 spec=0.567 flag_mal=0.02 | rad_full[two_sided|substitute]: sens=0.217 spec=0.765 flag_mal=0.17
+z=1.0: fedavg: sens=0.313 spec=0.622 flag_mal=0.00 | rad_gh: sens=0.232 spec=0.731 flag_mal=0.06 | rad_full: sens=0.358 spec=0.588 flag_mal=0.04 | rad_full[two_sided|substitute]: sens=0.191 spec=0.804 flag_mal=0.21
+z=1.5: fedavg: sens=0.339 spec=0.583 flag_mal=0.00 | rad_gh: sens=0.202 spec=0.777 flag_mal=0.13 | rad_full: sens=0.360 spec=0.627 flag_mal=0.11 | rad_full[two_sided|substitute]: sens=0.190 spec=0.822 flag_mal=0.28
+z=2.0: fedavg: sens=0.378 spec=0.556 flag_mal=0.00 | rad_gh: sens=0.151 spec=0.835 flag_mal=0.20 | rad_full: sens=0.378 spec=0.658 flag_mal=0.14 | rad_full[two_sided|substitute]: sens=0.140 spec=0.852 flag_mal=0.36
+z=2.5: fedavg: sens=0.419 spec=0.535 flag_mal=0.00 | rad_gh: sens=0.137 spec=0.853 flag_mal=0.29 | rad_full: sens=0.312 spec=0.690 flag_mal=0.19 | rad_full[two_sided|substitute]: sens=0.139 spec=0.866 flag_mal=0.47
+z=3.0: fedavg: sens=0.449 spec=0.509 flag_mal=0.00 | rad_gh: sens=0.116 spec=0.855 flag_mal=0.36 | rad_full: sens=0.253 spec=0.719 flag_mal=0.26 | rad_full[two_sided|substitute]: sens=0.120 spec=0.861 flag_mal=0.58
+z=4.0: fedavg: sens=0.469 spec=0.486 flag_mal=0.00 | rad_gh: sens=0.118 spec=0.853 flag_mal=0.51 | rad_full: sens=0.224 spec=0.754 flag_mal=0.35 | rad_full[two_sided|substitute]: sens=0.120 spec=0.875 flag_mal=0.66
+z=5.0: fedavg: sens=0.494 spec=0.463 flag_mal=0.00 | rad_gh: sens=0.119 spec=0.865 flag_mal=0.68 | rad_full: sens=0.211 spec=0.760 flag_mal=0.43 | rad_full[two_sided|substitute]: sens=0.122 spec=0.876 flag_mal=0.71
+
+=== invert: malicious count sweep (z=3.0) ===
+m=0/6: fedavg: sens=0.123 spec=0.861 | rad_gh: sens=0.086 spec=0.863 | rad_full: sens=0.148 spec=0.831 | rad_full[two_sided|substitute]: sens=0.055 spec=0.881
+m=1/6: fedavg: sens=0.191 spec=0.764 | rad_gh: sens=0.115 spec=0.845 | rad_full: sens=0.214 spec=0.775 | rad_full[two_sided|substitute]: sens=0.143 spec=0.854
+m=2/6: fedavg: sens=0.449 spec=0.509 | rad_gh: sens=0.116 spec=0.855 | rad_full: sens=0.253 spec=0.719 | rad_full[two_sided|substitute]: sens=0.120 spec=0.861
+m=3/6: fedavg: sens=0.574 spec=0.437 | rad_gh: sens=0.203 spec=0.769 | rad_full: sens=0.616 spec=0.374 | rad_full[two_sided|substitute]: sens=0.271 spec=0.714
+
+=== invert: partitioning regime (z=3.0) ===
+age_stratified: fedavg: sens=0.449 spec=0.509 flag_mal=0.00 flag_hon=0.00 | rad_gh: sens=0.116 spec=0.855 flag_mal=0.36 flag_hon=0.01 | rad_full: sens=0.253 spec=0.719 flag_mal=0.26 flag_hon=0.11 | rad_full[two_sided|substitute]: sens=0.120 spec=0.861 flag_mal=0.58 flag_hon=0.01
+dirichlet: fedavg: sens=0.467 spec=0.539 flag_mal=0.00 flag_hon=0.00 | rad_gh: sens=0.166 spec=0.814 flag_mal=0.52 flag_hon=0.01 | rad_full: sens=0.294 spec=0.651 flag_mal=0.47 flag_hon=0.15 | rad_full[two_sided|substitute]: sens=0.173 spec=0.809 flag_mal=0.49 flag_hon=0.03
+[saved] results/sweeps.json

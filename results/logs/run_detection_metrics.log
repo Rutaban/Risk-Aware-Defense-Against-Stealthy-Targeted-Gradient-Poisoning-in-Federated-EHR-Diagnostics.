@@ -1,0 +1,48 @@
+[data] Real MIMIC-IV Demo, 24h-index-window features: 234 admissions, 99 unique patients, 21.8% oncology-positive.
+
+=== attack: suppress ===
+multi_krum                           AUROC=0.549 [0.494, 0.602]  per-run=0.535+-0.260  AUPRC=0.512  flag(mal)=0.36 flag(hon)=0.32
+fltrust                              AUROC=0.666 [0.606, 0.714]  per-run=0.642+-0.199  AUPRC=0.588  flag(mal)=0.67 flag(hon)=0.50
+norm_clip                            AUROC=0.768 [0.740, 0.803]  per-run=0.798+-0.247  AUPRC=0.740  flag(mal)=0.00 flag(hon)=0.00
+g_only                               AUROC=0.703 [0.646, 0.754]  per-run=0.688+-0.238  AUPRC=0.479  flag(mal)=0.45 flag(hon)=0.27
+c_only                               AUROC=0.872 [0.823, 0.919]  per-run=0.853+-0.122  AUPRC=0.754  flag(mal)=0.26 flag(hon)=0.01  C alone=0.761
+rad_gc                               AUROC=0.786 [0.720, 0.843]  per-run=0.768+-0.226  AUPRC=0.553  flag(mal)=0.16 flag(hon)=0.06
+rad_ch                               AUROC=0.910 [0.867, 0.946]  per-run=0.887+-0.114  AUPRC=0.827  flag(mal)=0.21 flag(hon)=0.00
+rad_gh                               AUROC=0.644 [0.584, 0.697]  per-run=0.647+-0.224  AUPRC=0.391  flag(mal)=0.10 flag(hon)=0.12
+rad_full[recall|substitute]          AUROC=0.822 [0.778, 0.863]  per-run=0.812+-0.173  AUPRC=0.577  flag(mal)=0.15 flag(hon)=0.07  C alone=0.748
+rad_full[recall|marginal]            AUROC=0.669 [0.593, 0.736]  per-run=0.666+-0.232  AUPRC=0.457  flag(mal)=0.07 flag(hon)=0.05  C alone=0.550
+rad_full[two_sided|substitute]       AUROC=0.496 [0.441, 0.553]  per-run=0.493+-0.190  AUPRC=0.299  flag(mal)=0.03 flag(hon)=0.14  C alone=0.278
+rad_full[two_sided|marginal]         AUROC=0.599 [0.526, 0.670]  per-run=0.601+-0.246  AUPRC=0.404  flag(mal)=0.07 flag(hon)=0.04  C alone=0.466
+rad_full[balanced_accuracy|substitute] AUROC=0.623 [0.562, 0.683]  per-run=0.622+-0.208  AUPRC=0.368  flag(mal)=0.05 flag(hon)=0.12  C alone=0.493
+rad_full[balanced_accuracy|marginal] AUROC=0.441 [0.334, 0.540]  per-run=0.436+-0.287  AUPRC=0.321  flag(mal)=0.05 flag(hon)=0.06  C alone=0.334
+rad_full[auroc|substitute]           AUROC=0.619 [0.554, 0.687]  per-run=0.607+-0.214  AUPRC=0.390  flag(mal)=0.13 flag(hon)=0.15  C alone=0.541
+rad_full[auroc|marginal]             AUROC=0.589 [0.518, 0.666]  per-run=0.584+-0.204  AUPRC=0.382  flag(mal)=0.09 flag(hon)=0.09  C alone=0.506
+   AUROC(g_only) - AUROC(rad_gh) = +0.060 [+0.037, +0.085]
+   AUROC(rad_full[recall|substitute]) - AUROC(rad_gh) = +0.178 [+0.135, +0.230]
+   AUROC(rad_full[two_sided|substitute]) - AUROC(rad_gh) = -0.148 [-0.204, -0.089]
+   AUROC(multi_krum) - AUROC(rad_gh) = -0.094 [-0.143, -0.051]
+   AUROC(fltrust) - AUROC(rad_gh) = +0.023 [-0.070, +0.108]
+
+=== attack: invert ===
+multi_krum                           AUROC=0.753 [0.716, 0.792]  per-run=0.772+-0.181  AUPRC=0.690  flag(mal)=0.63 flag(hon)=0.19
+fltrust                              AUROC=0.591 [0.538, 0.646]  per-run=0.600+-0.146  AUPRC=0.417  flag(mal)=0.56 flag(hon)=0.39
+norm_clip                            AUROC=0.902 [0.883, 0.920]  per-run=0.911+-0.132  AUPRC=0.866  flag(mal)=0.00 flag(hon)=0.00
+g_only                               AUROC=0.831 [0.797, 0.866]  per-run=0.819+-0.164  AUPRC=0.643  flag(mal)=0.65 flag(hon)=0.17
+c_only                               AUROC=0.088 [0.048, 0.138]  per-run=0.095+-0.111  AUPRC=0.200  flag(mal)=0.02 flag(hon)=0.35  C alone=0.119
+rad_gc                               AUROC=0.469 [0.410, 0.525]  per-run=0.460+-0.193  AUPRC=0.363  flag(mal)=0.14 flag(hon)=0.09
+rad_ch                               AUROC=0.053 [0.014, 0.105]  per-run=0.053+-0.092  AUPRC=0.192  flag(mal)=0.01 flag(hon)=0.30
+rad_gh                               AUROC=0.846 [0.815, 0.879]  per-run=0.839+-0.166  AUPRC=0.670  flag(mal)=0.18 flag(hon)=0.04
+rad_full[recall|substitute]          AUROC=0.449 [0.377, 0.517]  per-run=0.440+-0.219  AUPRC=0.325  flag(mal)=0.12 flag(hon)=0.14  C alone=0.083
+rad_full[recall|marginal]            AUROC=0.496 [0.418, 0.567]  per-run=0.482+-0.205  AUPRC=0.343  flag(mal)=0.06 flag(hon)=0.08  C alone=0.146
+rad_full[two_sided|substitute]       AUROC=0.916 [0.895, 0.937]  per-run=0.901+-0.120  AUPRC=0.845  flag(mal)=0.35 flag(hon)=0.02  C alone=0.908
+rad_full[two_sided|marginal]         AUROC=0.830 [0.797, 0.861]  per-run=0.822+-0.127  AUPRC=0.686  flag(mal)=0.23 flag(hon)=0.05  C alone=0.662
+rad_full[balanced_accuracy|substitute] AUROC=0.753 [0.703, 0.795]  per-run=0.741+-0.161  AUPRC=0.579  flag(mal)=0.17 flag(hon)=0.05  C alone=0.510
+rad_full[balanced_accuracy|marginal] AUROC=0.759 [0.693, 0.818]  per-run=0.748+-0.199  AUPRC=0.614  flag(mal)=0.16 flag(hon)=0.04  C alone=0.535
+rad_full[auroc|substitute]           AUROC=0.790 [0.716, 0.855]  per-run=0.780+-0.194  AUPRC=0.620  flag(mal)=0.28 flag(hon)=0.07  C alone=0.627
+rad_full[auroc|marginal]             AUROC=0.805 [0.751, 0.852]  per-run=0.795+-0.157  AUPRC=0.645  flag(mal)=0.19 flag(hon)=0.03  C alone=0.561
+   AUROC(g_only) - AUROC(rad_gh) = -0.015 [-0.040, +0.010]
+   AUROC(rad_full[recall|substitute]) - AUROC(rad_gh) = -0.397 [-0.481, -0.323]
+   AUROC(rad_full[two_sided|substitute]) - AUROC(rad_gh) = +0.069 [+0.042, +0.096]
+   AUROC(multi_krum) - AUROC(rad_gh) = -0.094 [-0.132, -0.053]
+   AUROC(fltrust) - AUROC(rad_gh) = -0.255 [-0.327, -0.184]
+[saved] results/detection_roc_pr.json

@@ -1,0 +1,187 @@
+{
+ "candidates": [
+  {
+   "weights": {
+    "alpha": 1.0,
+    "beta": 0.0,
+    "gamma": 0.0
+   },
+   "suppress": {
+    "auroc": 0.9642625,
+    "detect": 0.6916666666666667,
+    "honest_fp": 0.025
+   },
+   "invert": {
+    "auroc": 0.993825,
+    "detect": 0.9333333333333332,
+    "honest_fp": 0.02291666666666667
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.0,
+    "beta": 1.0,
+    "gamma": 0.0
+   },
+   "suppress": {
+    "auroc": 0.898775,
+    "detect": 0.9,
+    "honest_fp": 0.10833333333333332
+   },
+   "invert": {
+    "auroc": 0.8707500000000001,
+    "detect": 0.6916666666666667,
+    "honest_fp": 0.1125
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.5,
+    "beta": 0.5,
+    "gamma": 0.0
+   },
+   "suppress": {
+    "auroc": 0.9883500000000001,
+    "detect": 0.9416666666666667,
+    "honest_fp": 0.09583333333333335
+   },
+   "invert": {
+    "auroc": 0.987875,
+    "detect": 0.925,
+    "honest_fp": 0.09791666666666667
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.4,
+    "beta": 0.4,
+    "gamma": 0.2
+   },
+   "suppress": {
+    "auroc": 1.0,
+    "detect": 1.0,
+    "honest_fp": 0.06041666666666666
+   },
+   "invert": {
+    "auroc": 0.98975,
+    "detect": 0.925,
+    "honest_fp": 0.07291666666666666
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.4,
+    "beta": 0.0,
+    "gamma": 0.2
+   },
+   "suppress": {
+    "auroc": 0.9972500000000001,
+    "detect": 1.0,
+    "honest_fp": 0.020833333333333332
+   },
+   "invert": {
+    "auroc": 1.0,
+    "detect": 1.0,
+    "honest_fp": 0.0125
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.3,
+    "beta": 0.3,
+    "gamma": 0.4
+   },
+   "suppress": {
+    "auroc": 0.994575,
+    "detect": 0.9833333333333334,
+    "honest_fp": 0.09166666666666666
+   },
+   "invert": {
+    "auroc": 0.9956,
+    "detect": 1.0,
+    "honest_fp": 0.10208333333333333
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.6,
+    "beta": 0.3,
+    "gamma": 0.1
+   },
+   "suppress": {
+    "auroc": 0.98695,
+    "detect": 1.0,
+    "honest_fp": 0.03333333333333334
+   },
+   "invert": {
+    "auroc": 0.9877750000000001,
+    "detect": 1.0,
+    "honest_fp": 0.03125
+   }
+  },
+  {
+   "weights": {
+    "alpha": 0.3,
+    "beta": 0.6,
+    "gamma": 0.1
+   },
+   "suppress": {
+    "auroc": 0.9846499999999999,
+    "detect": 1.0,
+    "honest_fp": 0.12291666666666667
+   },
+   "invert": {
+    "auroc": 0.985075,
+    "detect": 0.95,
+    "honest_fp": 0.10208333333333335
+   }
+  }
+ ],
+ "tuning_seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "stealth_budget_z": 2.5,
+ "selection": "none, weights fixed a priori (see module docstring)",
+ "environment": {
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.9.4"
+ },
+ "eval_seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61
+ ],
+ "calibration_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

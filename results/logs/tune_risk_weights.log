@@ -1,0 +1,9 @@
+alpha=1.0 beta=0.0 gamma=0.0  suppress: AUROC=0.964 detect=0.69 fp=0.03  invert: AUROC=0.994 detect=0.93 fp=0.02
+alpha=0.0 beta=1.0 gamma=0.0  suppress: AUROC=0.899 detect=0.90 fp=0.11  invert: AUROC=0.871 detect=0.69 fp=0.11
+alpha=0.5 beta=0.5 gamma=0.0  suppress: AUROC=0.988 detect=0.94 fp=0.10  invert: AUROC=0.988 detect=0.93 fp=0.10
+alpha=0.4 beta=0.4 gamma=0.2  suppress: AUROC=1.000 detect=1.00 fp=0.06  invert: AUROC=0.990 detect=0.93 fp=0.07
+alpha=0.4 beta=0.0 gamma=0.2  suppress: AUROC=0.997 detect=1.00 fp=0.02  invert: AUROC=1.000 detect=1.00 fp=0.01
+alpha=0.3 beta=0.3 gamma=0.4  suppress: AUROC=0.995 detect=0.98 fp=0.09  invert: AUROC=0.996 detect=1.00 fp=0.10
+alpha=0.6 beta=0.3 gamma=0.1  suppress: AUROC=0.987 detect=1.00 fp=0.03  invert: AUROC=0.988 detect=1.00 fp=0.03
+alpha=0.3 beta=0.6 gamma=0.1  suppress: AUROC=0.985 detect=1.00 fp=0.12  invert: AUROC=0.985 detect=0.95 fp=0.10
+[saved] results/risk_weight_search.json

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Risk Aware Defense Against Stealthy Targeted Gradient Poisoning in Federated EHR Diagnostics"
+authors:
+  - family-names: Jania
+    given-names: Rutaban
+    affiliation: "Institute of Information Technology, Jahangirnagar University"
+  - family-names: Biswas
+    given-names: Joya
+    affiliation: "Institute of Information Technology, Jahangirnagar University"
+  - family-names: Ahmed
+    given-names: Farhan Sadik
+    affiliation: "Lassonde School of Engineering, York University"
+  - family-names: Hossain
+    given-names: MD Fahim
+    affiliation: "Department of Anthropology, Jahangirnagar University"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Risk Aware Defense Against Stealthy Targeted Gradient Poisoning in Federated EHR Diagnostics"
+  authors:
+    - family-names: Jania
+      given-names: Rutaban
+    - family-names: Biswas
+      given-names: Joya
+    - family-names: Ahmed
+      given-names: Farhan Sadik
+    - family-names: Hossain
+      given-names: MD Fahim
+  conference:
+    name: "6th International Conference on Trends in Electronics and Health Informatics (TEHI 2026)"
+  year: 2026

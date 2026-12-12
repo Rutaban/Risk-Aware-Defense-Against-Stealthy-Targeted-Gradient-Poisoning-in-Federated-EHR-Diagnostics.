@@ -1,0 +1,41 @@
+
+=== synthetic: clean ===
+fedavg                           acc=0.999+-0.001 sens=0.999 spec=1.000 auroc=1.000
+multi_krum                       acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000
+fltrust                          acc=0.999+-0.001 sens=0.999 spec=1.000 auroc=1.000
+rad_gh                           acc=1.000+-0.001 sens=0.998 spec=1.000 auroc=1.000
+rad_full                         acc=0.999+-0.001 sens=0.998 spec=1.000 auroc=1.000
+rad_full[two_sided|substitute]   acc=1.000+-0.001 sens=0.998 spec=1.000 auroc=1.000
+
+=== synthetic: suppress_z3_2of10 ===
+fedavg                           acc=0.996+-0.004 sens=0.979 spec=1.000 auroc=1.000
+multi_krum                       acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.798
+fltrust                          acc=0.999+-0.002 sens=0.999 spec=0.999 auroc=1.000  detection AUROC=0.699
+rad_gh                           acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.993
+rad_full                         acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.999
+rad_full[two_sided|substitute]   acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.994
+
+=== synthetic: suppress_z3_4of10 ===
+fedavg                           acc=0.914+-0.080 sens=0.585 spec=1.000 auroc=0.971
+multi_krum                       acc=0.955+-0.033 sens=0.778 spec=1.000 auroc=0.989  detection AUROC=0.788
+fltrust                          acc=0.999+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.754
+rad_gh                           acc=0.999+-0.002 sens=0.996 spec=1.000 auroc=1.000  detection AUROC=0.942
+rad_full                         acc=1.000+-0.001 sens=0.998 spec=1.000 auroc=1.000  detection AUROC=1.000
+rad_full[two_sided|substitute]   acc=1.000+-0.001 sens=0.998 spec=1.000 auroc=1.000  detection AUROC=1.000
+
+=== synthetic: invert_z3_2of10 ===
+fedavg                           acc=0.999+-0.002 sens=0.995 spec=1.000 auroc=1.000
+multi_krum                       acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.815
+fltrust                          acc=0.999+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.855
+rad_gh                           acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=1.000
+rad_full                         acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.996
+rad_full[two_sided|substitute]   acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.994
+
+=== synthetic: invert_z3_4of10 ===
+fedavg                           acc=0.803+-0.273 sens=0.798 spec=0.805 auroc=0.813
+multi_krum                       acc=0.987+-0.024 sens=0.965 spec=0.993 auroc=0.993  detection AUROC=0.918
+fltrust                          acc=0.999+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=0.886
+rad_gh                           acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=1.000
+rad_full                         acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=1.000
+rad_full[two_sided|substitute]   acc=1.000+-0.001 sens=0.999 spec=1.000 auroc=1.000  detection AUROC=1.000
+[saved] results/synthetic_check.json

@@ -1,0 +1,68 @@
+{
+ "tamper": {
+  "valid_before_tamper": true,
+  "valid_after_score_tamper": false,
+  "valid_after_decision_tamper": false,
+  "tamper_detected": true
+ },
+ "replay": {
+  "first_submission_flagged": false,
+  "resubmission_at_round_5_flagged": true,
+  "replay_detection_works": true
+ },
+ "conflict": {
+  "first_submission_flagged": false,
+  "second_submission_flagged": true,
+  "conflict_detection_works": true
+ },
+ "overhead": {
+  "model_parameters": 929,
+  "clients_per_round": 6,
+  "rounds": 20,
+  "repeats": 200,
+  "median_hash_time_us_per_round": 13.874999999607951,
+  "median_append_time_us_per_round": 16.833000000104903,
+  "median_verify_time_ms_full_chain": 0.2831460000001229,
+  "chain_valid": true,
+  "storage_bytes_total": 38387,
+  "storage_bytes_per_round": 1919.35
+ },
+ "environment": {
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.9.4"
+ },
+ "eval_seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61
+ ],
+ "calibration_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}
